@@ -12,3 +12,6 @@ Welcome to the SYS360_TechJournal
 * [Lab 2‐2: EC2 Web Server](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-2%E2%80%902:-EC2-Web-Server)
 
 * [Lab 2‐3 IAM Console](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-2%E2%80%903-IAM-Console)
+
+## Week 3
+
