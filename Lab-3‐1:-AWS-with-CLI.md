@@ -25,9 +25,7 @@ In order to use AWS CLI
 * In any learner lab, go to AWS Details > AWS CLI > Show
 * Copy this into the file `%USERPROFILE%\.aws\credentials`
 * Put the following into `%USERPROFIL%\.aws\config`
-    * `[default] 
-
-region = us-east-1`
+    * ``[default] > > region = us-east-1``
 
 
 
