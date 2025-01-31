@@ -11,3 +11,4 @@
 ![image](https://github.com/user-attachments/assets/eb82d13c-19cc-45f0-98fb-0f41f178ff87)
 
 ## Screenshot showing that the Instances are terminated
+![image](https://github.com/user-attachments/assets/192858b1-2223-434d-9caa-ecd191b4b854)
