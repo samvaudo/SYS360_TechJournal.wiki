@@ -16,3 +16,5 @@ Welcome to the SYS360_TechJournal
 ## Week 3
 
 * [Lab 3‐1: AWS with CLI](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-3%E2%80%901:-AWS-with-CLI)
+
+* [Lab 3‐2: AWS EC2 with CLI Part 2](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-3%E2%80%902:-AWS-EC2-with-CLI-Part-2)
