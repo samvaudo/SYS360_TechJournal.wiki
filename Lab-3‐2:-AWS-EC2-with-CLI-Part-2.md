@@ -12,3 +12,15 @@
 
 ## Screenshot showing that the Instances are terminated
 ![image](https://github.com/user-attachments/assets/192858b1-2223-434d-9caa-ecd191b4b854)
+
+### Notes
+
+How to filter and query via `aws describe-instances`
+
+* Filter
+    * `aws ec2 describe-instances --filters Name=<variable name, like instance-id or instance-state-name>,Values=<what is being filtered by variables>, --output text`
+    * Can implement multiple filters by putting `""` around the contents of each `Name/Values` pair
+
+* Query
+    * `aws ec2 describe-instances --query "Reservations[*].Instances[*].[<value to be displayed>]`
+    * Can implement mutiple queries by putting a `,` next to each value to be displayed area
