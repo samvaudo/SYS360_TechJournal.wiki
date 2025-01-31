@@ -10,4 +10,26 @@
 ## From the AWS Console - EC2 - Instances - Screenshot showing the terminated instance (you may need to refresh if it still shows running)
 ![image](https://github.com/user-attachments/assets/bc2c2f6d-417a-4f4f-82a2-02d9edc0060f)
 
+### Notes
+
+To terminate instances by instance ID
+
+* `aws ec2 terminate-instances --instance-ids <instance id to be deleted>`
+
+To Launch Instances
+
+* `aws ec2 run-instances --image-id <ami ID of instance type to create> --count 1 --instance-type <typically t2.micro, but can be changed> --key-name <key name as displayed on ec2 key pairs> --security-groups <security group name as displayed on ec2 security groups> --region <typically us-east-1, but can be changed to local region>`
+
+In order to use AWS CLI
+
+* In any learner lab, go to AWS Details > AWS CLI > Show
+* Copy this into the file `%USERPROFILE%\.aws\credentials`
+* Put the following into `%USERPROFIL%\.aws\config`
+    * `[default] 
+
+region = us-east-1`
+
+
+
+
 
