@@ -18,3 +18,11 @@ Welcome to the SYS360_TechJournal
 * [Lab 3‐1: AWS with CLI](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-3%E2%80%901:-AWS-with-CLI)
 
 * [Lab 3‐2: AWS EC2 with CLI Part 2](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-3%E2%80%902:-AWS-EC2-with-CLI-Part-2)
+
+## Week 4
+
+### Assignments
+
+* [Assignment 4‐1 Working with EBS](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-4%E2%80%901-Working-with-EBS)
+
+* [Assignment 4‐2 ‐ Writing Assignment ‐ Amazon GuardDuty](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-4%E2%80%902-%E2%80%90-Writing-Assignment-%E2%80%90-Amazon-GuardDuty)
