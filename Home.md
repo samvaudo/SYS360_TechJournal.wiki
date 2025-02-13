@@ -25,7 +25,6 @@ Welcome to the SYS360_TechJournal
 
 * [Assignment 4‐1 Working with EBS](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-4%E2%80%901-Working-with-EBS)
 
-* [Assignment 4‐2 ‐ Writing Assignment ‐ Amazon GuardDuty](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-4%E2%80%902-%E2%80%90-Writing-Assignment-%E2%80%90-Amazon-GuardDuty)
 
 ### Labs
 
