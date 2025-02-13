@@ -26,3 +26,9 @@ Welcome to the SYS360_TechJournal
 * [Assignment 4‐1 Working with EBS](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-4%E2%80%901-Working-with-EBS)
 
 * [Assignment 4‐2 ‐ Writing Assignment ‐ Amazon GuardDuty](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-4%E2%80%902-%E2%80%90-Writing-Assignment-%E2%80%90-Amazon-GuardDuty)
+
+### Labs
+
+* [Lab 4‐1: S3 Server‐side Encryption ‐ Server Provided Keys](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-4%E2%80%901:-S3-Server%E2%80%90side-Encryption-%E2%80%90-Server-Provided-Keys)
+
+* [Lab 4‐2: S3 SSE ‐ Client Provided Keys](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-4%E2%80%902:-S3-SSE-%E2%80%90-Client-Provided-Keys)
