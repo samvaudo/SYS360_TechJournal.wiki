@@ -40,5 +40,59 @@
     * `mkdir phpMyAdmin && tar -xvzf phpMyAdmin-latest-all-languages.tar.gz -C phpMyAdmin --strip-components 1`
     * `rm phpMyAdmin-latest-all-languages.tar.gz`
 
+## Wordpress install on LAMP
+
+* Download and unzip WordPress package
+    * `wget https://wordpress.org/latest.tar.gz`
+    * `tar -xzf latest.tar.gz`
+* Start and login to WordPress install
+    * `sudo systemctl start mariadb`
+    * `mysql -u root -p`
+_This portion is done inside the MySQL cmd prompt
+* Create a username/password combo for MySQL database
+    * `CREATE USER '<username>'@'localhost' IDENTIFIED BY '<password>';`
+* Create MySQL Database and grant privileges
+    * `CREATE DATABASE `<database name>`;`
+    * `GRANT ALL PRIVILEGES ON `wordpress-db`.* TO "<username>"@"localhost";
+    * `FLUSH PRIVILEGES;`
+    * `exit`
+* Create `wp-config.php`
+    * `cp wordpress/wp-config-sample.php wordpress/wp-config.php`
+    * `nano wordpress/wp-config.php` and replace the following:
+        * `define('DB_NAME', '<database name>');
+        * `define('DB_USER', '<username>');`
+        * `define('DB_PASSWORD', '<password>');`
+        * Replace the `KEY` and `SALT` values from a generated one on this link
+            * https://api.wordpress.org/secret-key/1.1/salt/
+* Install WP files to root
+    * `cp -r wordpress/* /var/www/html/`
+* Allow WordPress to use Permalinks
+    * `sudo vim /etc/httpd/conf/httpd.conf`
+        * Replace the `AllowOverride None` to `AllowOverride All` under the section `<Directory "/var/www/html">`
+* Install PHP graphics
+    * `sudo yum install php-gd`
+    * To Verify: `sudo yum list installed | grep php`
+* Fix file perms
+    * `sudo chown -R apache /var/www`
+    * `sudo chgrp -R apache /var/www`
+    * `sudo chmod 2775 /var/www`
+    * `find /var/www -type d -exec sudo chmod 2775 {} \;`
+    * `find /var/www -type f -exec sudo chmod 0664 {} \;`
+
+* Restart services and run WordPress install script
+    * `sudo systemctl restart httpd`
+    * `sudo systemctl enable httpd && sudo systemctl enable mariadb`
+    * `sudo systemctl status mariadb`
+        * If not running, run `sudo systemctl start mariadb`
+    * `sudo systemctl status httpd`
+        * If not running, run `sudo systemctl start httpd`
+WordPress should be accessible on the AWS EC2 public DNS
+
+
+
+
+
+
+
 
 
