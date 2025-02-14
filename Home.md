@@ -36,3 +36,4 @@ Welcome to the SYS360_TechJournal
 * [Lab 5‐1: LAMP Stack in AWS ‐ Part 1](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-5%E2%80%901:-LAMP-Stack-in-AWS-%E2%80%90-Part-1)
 * [Lab 5‐2: LAMP Stack in AWS Part 2](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-5%E2%80%902:-LAMP-Stack-in-AWS-Part-2)
 * [Lab 5‐3: Setting up WordPress on LAMP](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-5%E2%80%903:-Setting-up-WordPress-on-LAMP)
+* (SUPPLEMENTARY) [LAMP Install Guide](https://github.com/samvaudo/SYS360_TechJournal/wiki/Prep-and-Install-LAMP-Server-w--AWS)
