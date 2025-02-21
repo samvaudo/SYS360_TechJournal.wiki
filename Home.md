@@ -33,8 +33,22 @@ Welcome to the SYS360_TechJournal
 * [Lab 4‐2: S3 SSE ‐ Client Provided Keys](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-4%E2%80%902:-S3-SSE-%E2%80%90-Client-Provided-Keys)
 
 ## Week 5
+
+### Labs
 * [Lab 5‐1: LAMP Stack in AWS ‐ Part 1](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-5%E2%80%901:-LAMP-Stack-in-AWS-%E2%80%90-Part-1)
 * [Lab 5‐2: LAMP Stack in AWS Part 2](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-5%E2%80%902:-LAMP-Stack-in-AWS-Part-2)
 * [Lab 5‐3: Setting up WordPress on LAMP](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-5%E2%80%903:-Setting-up-WordPress-on-LAMP)
 * (SUPPLEMENTARY) [LAMP Install Guide](https://github.com/samvaudo/SYS360_TechJournal/wiki/Prep-and-Install-LAMP-Server-w--AWS)
+
+### Assignments
 * [Assignment 5-2 Protecting Data in Your Application](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-5%E2%80%902-Protecting-Data-in-Your-Application)
+
+## Week 6
+
+### Labs
+* [Lab 6‐1: Build a Database Server](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-6%E2%80%901:-Build-a-Database-Server)
+* [Lab 6‐2: Getting Started with DynamoDB](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-6%E2%80%902:-Getting-Started-with-DynamoDB)
+
+### Assignments
+
+* [Assignment 6‐1: AWS Cloud Foundations Module 8](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-6%E2%80%901:-AWS-Cloud-Foundations-Module-8)
