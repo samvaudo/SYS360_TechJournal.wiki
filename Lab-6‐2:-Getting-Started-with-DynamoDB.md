@@ -8,5 +8,7 @@
 ![image](https://github.com/user-attachments/assets/426d2561-91ca-4ceb-af4f-1cfec39e4f87)
 
 ## Screenshot of successful query of new table
+![image](https://github.com/user-attachments/assets/08b1219d-5d72-41d6-84b4-77a1a9b66008)
 
 ## Showing the specifics of why the 2 items failed import
+![image](https://github.com/user-attachments/assets/a0cd91bf-c11c-4006-817f-234b79e6db52)
