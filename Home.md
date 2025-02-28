@@ -52,3 +52,10 @@ Welcome to the SYS360_TechJournal
 ### Assignments
 
 * [Assignment 6‐1: AWS Cloud Foundations Module 8](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-6%E2%80%901:-AWS-Cloud-Foundations-Module-8)
+
+## Week 8
+
+### Labs
+
+* [Lab 8‐1: TLS for LAMP Stack](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-8%E2%80%901:-TLS-for-LAMP-Stack)
+* [Lab 8‐2 ‐ Let's Encrypt for TLS](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-8%E2%80%902-%E2%80%90-Let's-Encrypt-for-TLS)
