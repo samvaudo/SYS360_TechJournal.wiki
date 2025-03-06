@@ -1,1 +1,1 @@
-1
+## Screenshot showing your web browser with you encrypted (https/lock visible) and hostname in address bar
