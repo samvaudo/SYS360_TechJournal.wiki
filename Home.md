@@ -60,4 +60,10 @@ Welcome to the SYS360_TechJournal
 
 ## Week 9
 
+### Labs
+
 * [Lab 7-1: Class lab - IAM and Lightsail](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-7%E2%80%901:-Class-lab-%E2%80%90-IAM-and-Lightsail)
+
+### Activity
+
+[Assignment 7‐1 Elastic Beanstalk Activity](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-7%E2%80%901-Elastic-Beanstalk-Activity)
