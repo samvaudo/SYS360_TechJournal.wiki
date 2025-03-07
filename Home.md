@@ -55,7 +55,9 @@ Welcome to the SYS360_TechJournal
 
 ## Week 8
 
-### Labs
-
 * [Lab 8‐1: TLS for LAMP Stack](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-8%E2%80%901:-TLS-for-LAMP-Stack)
 * [Lab 8‐2 ‐ Let's Encrypt for TLS](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-8%E2%80%902-%E2%80%90-Let's-Encrypt-for-TLS)
+
+## Week 9
+
+* [Lab 7-1: Class lab - IAM and Lightsail](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-7%E2%80%901:-Class-lab-%E2%80%90-IAM-and-Lightsail)
