@@ -67,3 +67,8 @@ Welcome to the SYS360_TechJournal
 ### Activity
 
 * [Assignment 7‐1 Elastic Beanstalk Activity](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-7%E2%80%901-Elastic-Beanstalk-Activity)
+
+### Week 10
+
+* [Lab 9‐1: Monitoring Instances with Amazon CloudWatch](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-9%E2%80%901:-Monitoring-Instances-with-Amazon-CloudWatch)
+* [Lab 9‐2: CloudWatch Agent on Windows](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-9%E2%80%902:-CloudWatch-Agent-on-Windows)
