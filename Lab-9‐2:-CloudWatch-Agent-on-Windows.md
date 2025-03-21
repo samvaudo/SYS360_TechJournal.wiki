@@ -1,1 +1,1 @@
-## SUUBMITTED BY Jaden G
+## SUBMITTED BY Jaden G
