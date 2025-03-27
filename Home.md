@@ -72,3 +72,5 @@ Welcome to the SYS360_TechJournal
 
 * [Lab 9‐1: Monitoring Instances with Amazon CloudWatch](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-9%E2%80%901:-Monitoring-Instances-with-Amazon-CloudWatch)
 * [Lab 9‐2: CloudWatch Agent on Windows](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-9%E2%80%902:-CloudWatch-Agent-on-Windows)
+
+* [Assignment 9-1 AWS Security Logging and Monitoring](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-9%E2%80%901-AWS-Security-Logging-and-Monitoring)
