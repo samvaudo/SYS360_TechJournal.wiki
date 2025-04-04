@@ -92,14 +92,27 @@ Repeat the creation process with the same exact options as above, except with th
 **To make sure it works**
 
 SSH into the public instance
+![image](https://github.com/user-attachments/assets/4f6d3c7f-4ed2-48fd-ab1a-c4e9392b6b7e)
 
+Exit, then scp the keypair with the following command:
+
+`scp -i <keypairpath> <keypairpath> ubuntu@<publicIP>`
+
+Then use `chmod 400 <keypairname>` in the system to assign the right permissions
 
 ## SUBMIT: Screenshot of New VPC Details
+![image](https://github.com/user-attachments/assets/a0a613f3-c134-42a8-865e-cde050cb6c5c)
 
 ## SUBMIT: Screenshot of Subnet Details
+![image](https://github.com/user-attachments/assets/1f68e3b5-2ca3-4627-b7c0-fcb0bd51f56c)
+![image](https://github.com/user-attachments/assets/a6333309-87b4-4257-a98e-02a4162b0a3c)
 
 ## SUBMIT: Screenshot of New Routing Table Details
+![image](https://github.com/user-attachments/assets/c02ee990-d4ea-4a6f-8ca0-191930a6ad53)
+![image](https://github.com/user-attachments/assets/be4073e0-6f02-4c76-9bd3-05b5d97e5a80)
 
 ## SUBMIT: Screenshot of Pings from Private Instance (success to Public, Fail to Internet)
+![image](https://github.com/user-attachments/assets/c9df9190-86e0-42bc-93fe-feed2d01d81d)
 
 ## SUBMIT: Screenshot of Pings from Public Instance (success to Private, Success to Internet)
+![image](https://github.com/user-attachments/assets/82986427-201e-49cd-95bb-31b454c3b56b)
