@@ -1,11 +1,11 @@
 Welcome to the SYS360_TechJournal
 
-## Week 1
+## Mod 1
 * [Lab 1‐1: Accessing the AWS Sandbox in Cloud Foundations Course](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-1%E2%80%901:-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course)
 
 * [Lab 1-2: AWS Learner-Lab Set-Up](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-1%E2%80%902:-AWS-Learner%E2%80%90Lab-Set%E2%80%90Up)
 
-## Week 2
+## Mod 2
 
 * [Lab 2‐1: Getting Started with Amazon EC2](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-2%E2%80%901:-Getting-Started-with-Amazon-EC2)
 
@@ -13,13 +13,13 @@ Welcome to the SYS360_TechJournal
 
 * [Lab 2‐3: IAM Console](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-2%E2%80%903:-IAM-Console)
 
-## Week 3
+## Mod 3
 
 * [Lab 3‐1: AWS with CLI](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-3%E2%80%901:-AWS-with-CLI)
 
 * [Lab 3‐2: AWS EC2 with CLI Part 2](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-3%E2%80%902:-AWS-EC2-with-CLI-Part-2)
 
-## Week 4
+## Mod 4
 
 ### Assignments
 
@@ -32,7 +32,7 @@ Welcome to the SYS360_TechJournal
 
 * [Lab 4‐2: S3 SSE ‐ Client Provided Keys](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-4%E2%80%902:-S3-SSE-%E2%80%90-Client-Provided-Keys)
 
-## Week 5
+## Mod 5
 
 ### Labs
 * [Lab 5‐1: LAMP Stack in AWS ‐ Part 1](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-5%E2%80%901:-LAMP-Stack-in-AWS-%E2%80%90-Part-1)
@@ -43,7 +43,7 @@ Welcome to the SYS360_TechJournal
 ### Assignments
 * [Assignment 5-2 Protecting Data in Your Application](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-5%E2%80%902-Protecting-Data-in-Your-Application)
 
-## Week 6
+## Mod 6
 
 ### Labs
 * [Lab 6‐1: Build a Database Server](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-6%E2%80%901:-Build-a-Database-Server)
@@ -53,12 +53,7 @@ Welcome to the SYS360_TechJournal
 
 * [Assignment 6‐1: AWS Cloud Foundations Module 8](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-6%E2%80%901:-AWS-Cloud-Foundations-Module-8)
 
-## Week 8
-
-* [Lab 8‐1: TLS for LAMP Stack](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-8%E2%80%901:-TLS-for-LAMP-Stack)
-* [Lab 8‐2 ‐ Let's Encrypt for TLS](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-8%E2%80%902-%E2%80%90-Let's-Encrypt-for-TLS)
-
-## Week 9
+## Mod 7
 
 ### Labs
 
@@ -68,9 +63,15 @@ Welcome to the SYS360_TechJournal
 
 * [Assignment 7‐1 Elastic Beanstalk Activity](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-7%E2%80%901-Elastic-Beanstalk-Activity)
 
-### Week 10
+## Mod 8
+
+* [Lab 8‐1: TLS for LAMP Stack](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-8%E2%80%901:-TLS-for-LAMP-Stack)
+* [Lab 8‐2 ‐ Let's Encrypt for TLS](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-8%E2%80%902-%E2%80%90-Let's-Encrypt-for-TLS)
+
+### Mod 9
 
 * [Lab 9‐1: Monitoring Instances with Amazon CloudWatch](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-9%E2%80%901:-Monitoring-Instances-with-Amazon-CloudWatch)
 * [Lab 9‐2: CloudWatch Agent on Windows](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-9%E2%80%902:-CloudWatch-Agent-on-Windows)
 
 * [Assignment 9-1 AWS Security Logging and Monitoring](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-9%E2%80%901-AWS-Security-Logging-and-Monitoring)
+
