@@ -61,6 +61,25 @@ Click Route Tables > Create route table
 Create the route table as shown below, then click "Create route table"
 ![image](https://github.com/user-attachments/assets/f1f0b381-f687-4747-a395-c1e86c24ec64)
 
+Repeat the process, but now naming the table "PrivateRouteTable" instead
+![image](https://github.com/user-attachments/assets/e62b4b31-d34a-4112-aeb4-343533ee912a)
+
+To associate the Public subnet to the public table, select the box with the Public Table, then click Actions > Edit subnet associations
+![image](https://github.com/user-attachments/assets/7cc5d63a-55e5-4732-9395-eafa309a97ac)
+
+Then select PublicSubnet, then click "Save association"
+![image](https://github.com/user-attachments/assets/47d48f0a-1420-46b0-9313-09d22267473d)
+
+Do the same to the Private Route table and the Private Subnet
+![image](https://github.com/user-attachments/assets/291550df-a2f0-4ad9-aa67-b65cb698b256)
+
+**To edit traffic rules in the PublicRouteTable** 
+
+In the PublicRouteTable page, click Routes > Edit Routes
+![image](https://github.com/user-attachments/assets/c358c515-9c32-4685-a00a-7a8a7b921645)
+
+Add a route and edit it to the following specifications, then click Save Changes
+![image](https://github.com/user-attachments/assets/dcdfbf12-b19d-46b5-ba94-661570aad93e)
 
 ## SUBMIT: Screenshot of New VPC Details
 
