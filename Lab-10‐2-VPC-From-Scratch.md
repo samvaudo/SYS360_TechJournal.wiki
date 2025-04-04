@@ -81,6 +81,19 @@ In the PublicRouteTable page, click Routes > Edit Routes
 Add a route and edit it to the following specifications, then click Save Changes
 ![image](https://github.com/user-attachments/assets/dcdfbf12-b19d-46b5-ba94-661570aad93e)
 
+**To associate an EC2 instance On EC2 Dashboard**
+
+For the public instance, create a free tier Ubuntu instance with the name "PublicInstance" with a keypair you have attached, with the following network configuration
+![image](https://github.com/user-attachments/assets/0a592f37-e72e-42c1-b216-289ca01f3c94)
+
+Repeat the creation process with the same exact options as above, except with the name "PrivateInstance" and with the following network configuration
+![image](https://github.com/user-attachments/assets/21d81445-1f0b-490b-9dba-3c9ed5cf44a8)
+
+**To make sure it works**
+
+SSH into the public instance
+
+
 ## SUBMIT: Screenshot of New VPC Details
 
 ## SUBMIT: Screenshot of Subnet Details
