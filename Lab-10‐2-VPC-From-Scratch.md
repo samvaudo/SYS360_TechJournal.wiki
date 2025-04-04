@@ -53,6 +53,14 @@ Back at the "Internet Gateways" tab, select the checkbox with the new gateway, t
 Select the test VPC we created, then click "Attach internet gateway"
 ![image](https://github.com/user-attachments/assets/994ade29-4339-4231-849a-680de9375d6d)
 
+**To Create route tables**
+
+Click Route Tables > Create route table
+![image](https://github.com/user-attachments/assets/0717e4af-0655-4f5d-9dc6-96179ff413ff)
+
+Create the route table as shown below, then click "Create route table"
+![image](https://github.com/user-attachments/assets/f1f0b381-f687-4747-a395-c1e86c24ec64)
+
 
 ## SUBMIT: Screenshot of New VPC Details
 
