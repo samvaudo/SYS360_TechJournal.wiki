@@ -28,13 +28,13 @@ Then the ID that is associated with your VPC
 ## SUBMIT: Screenshot of Subnets > Name
 ![image](https://github.com/user-attachments/assets/9cb27607-ee7b-4501-8c27-1504803a4b1b)
 
-To access the Internal Gateways, click "Internal Gateways"
+To access the Internet Gateways, click "Internet Gateways"
 ![image](https://github.com/user-attachments/assets/06893b14-3b1d-457c-b740-cc0ad3b76bdb)
 
 Then the ID associated with your VPC
 ![image](https://github.com/user-attachments/assets/b2366f20-873e-4ce1-b7b7-426bfeea3c83)
 
-## SUBMIT: Screenshot of Internal Gateways
+## SUBMIT: Screenshot of Internet Gateways
 ![image](https://github.com/user-attachments/assets/b268e8d4-0714-458b-a33a-281b7e82a33b)
 
 To access the Route Tables, click "Route tables"
