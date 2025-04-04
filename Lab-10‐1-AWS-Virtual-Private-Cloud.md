@@ -74,6 +74,41 @@ Then "Launch Instance"
 ## SUBMIT: Screenshot of your Running Instance using your new VPC
 ![image](https://github.com/user-attachments/assets/7985d5a9-3e6d-4fce-860a-b19ec54c8c1a)
 
-## Screenshot of apache page loaded using Elastic IP
+**In the VPC Console**
 
-## Screenshot of your server web page loaded using a dns name
+Choose "Elastic IPs
+![image](https://github.com/user-attachments/assets/342dc61c-0626-465c-9fdd-d9bfef58a40b)
+
+Then "Allocate Elastic IP address" > Allocate
+![image](https://github.com/user-attachments/assets/0aa0266a-5e3c-4899-8c8b-baae6c4d96e8)
+![image](https://github.com/user-attachments/assets/a56f0d40-1e68-401e-b41c-25a947d57c3b)
+
+With the news Elastic IP Address, choose actions, then Associate Elastic IP address
+![image](https://github.com/user-attachments/assets/f1fe6ad3-d833-4006-81fb-5d48d82496ee)
+
+Confirm that "Resource type" is "Instance" and select your instance
+![image](https://github.com/user-attachments/assets/9a4c48be-0bd6-4633-8e92-c4be12cb458c)
+
+The instances is now accessible from the Elastic IP
+
+**In a command prompt** 
+
+SSH into your instance
+![image](https://github.com/user-attachments/assets/ee76f717-f5e6-4e72-9bc5-df3988232835)
+
+Install Apache2 and systemctl enable it (You know this)
+
+It should be accessible!
+
+## SUBMIT: Screenshot of apache page loaded using Elastic IP
+![image](https://github.com/user-attachments/assets/6d9f9708-b0b0-4c9c-ba94-93da90012404)
+
+**To add it to DuckDNS (duckdns.org)**
+
+Go to duckdns.org, login, add the domain of the name of your choice, and update the ip address with the AWS IP
+![image](https://github.com/user-attachments/assets/dd385874-8225-4b8f-9f69-80e256495110)
+
+It should now appear!
+
+## SUBMIT: Screenshot of your server web page loaded using a dns name
+![image](https://github.com/user-attachments/assets/66f27385-9be7-4716-a2ec-2d3247ec760b)
