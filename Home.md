@@ -68,10 +68,14 @@ Welcome to the SYS360_TechJournal
 * [Lab 8‐1: TLS for LAMP Stack](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-8%E2%80%901:-TLS-for-LAMP-Stack)
 * [Lab 8‐2 ‐ Let's Encrypt for TLS](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-8%E2%80%902-%E2%80%90-Let's-Encrypt-for-TLS)
 
-### Mod 9
+## Mod 9
 
 * [Lab 9‐1: Monitoring Instances with Amazon CloudWatch](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-9%E2%80%901:-Monitoring-Instances-with-Amazon-CloudWatch)
 * [Lab 9‐2: CloudWatch Agent on Windows](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-9%E2%80%902:-CloudWatch-Agent-on-Windows)
 
 * [Assignment 9-1 AWS Security Logging and Monitoring](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-9%E2%80%901-AWS-Security-Logging-and-Monitoring)
 
+## Mod 10
+
+* [Lab 10‐1 AWS Virtual Private Cloud](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-10%E2%80%901-AWS-Virtual-Private-Cloud)
+* [Lab 10‐2 VPC From Scratch](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-10%E2%80%902-VPC-From-Scratch)
