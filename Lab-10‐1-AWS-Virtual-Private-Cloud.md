@@ -1,6 +1,6 @@
 # INSTRUCTIONS: 
 
-** To create a VPC in AWS **
+**To create a VPC in AWS **
 
 In an AWS Learner Environment, browse to VPC, and click "Create VPC"
 ![image](https://github.com/user-attachments/assets/fcd52bf4-f8ff-4c1a-bc53-2e29c3c03d58)
