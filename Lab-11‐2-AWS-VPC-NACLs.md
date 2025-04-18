@@ -83,7 +83,7 @@ And associate them with the respective subnets
 
 Configure the Public ACL to 
 
-
+[SHOWN HERE](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-11%E2%80%902-AWS-VPC-NACLs#deliverable-7--8-ss-of-public--private-nacl-rules)
 
 ## DELIVERABLE 4: SS of Blocked port 8080 to Public Instance Web from your workstation
 
