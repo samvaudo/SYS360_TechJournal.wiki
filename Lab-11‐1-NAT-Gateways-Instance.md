@@ -23,14 +23,14 @@ TO VALIDATE
 
 SSH into Pub Instance, then from Pub Instance, ssh into Priv Instance. Priv Instance should be able to ping 8.8.8.8, as well as install netcat via `sudo yum install nc` 
 
-![image](https://github.com/user-attachments/assets/ce59fb4d-fe39-4f31-a568-8b3ed6149d52)
-
-![image](https://github.com/user-attachments/assets/2140f03d-7d1d-446c-8ec1-2f523c4e00be)
-
-
 ## Deliverable 1: SS of your PrivateSubnet RouteTable showing it is using the NAT Instance
 
+![image](https://github.com/user-attachments/assets/abc7ec50-5e25-4147-aebb-6c3551ec3b89)
 
 ## Deliverable 2: SS of a successful ping of 8.8.8.8 from your Private Instance
 
+![image](https://github.com/user-attachments/assets/55a5cec9-96f9-484b-b0fd-02d4010317e1)
+
 ## Deliverable 3: SS of successful nc install on Private Instance (just running nc and getting the error is fine)
+
+![image](https://github.com/user-attachments/assets/7f1aa085-c79f-4c94-8801-51a60e9bb064)
