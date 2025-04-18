@@ -35,6 +35,11 @@ Scp the key pair if not done already, as well as chmod 400 on the .pem file
 
 Then, confirm you can SSH into the WEB instance via it's private IP, as well as SSH into the Private instance.
 
+![image](https://github.com/user-attachments/assets/92aebcd8-3fd6-4669-aa53-138868e71e2c)
+
+To edit the security groups: 
+
+Create the Security Group named "Public-Web" with the following rules, then click Create Security Group
 
 
 ## DELIVERABLE 1: SS of successful loading of webpage from port 80 & port 8080
