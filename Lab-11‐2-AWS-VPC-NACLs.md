@@ -81,17 +81,8 @@ And associate them with the respective subnets
 
 ![image](https://github.com/user-attachments/assets/5cc3bdd5-e6c8-4665-9a55-0ef3acb72cde)
 
-Configure the Public ACL to the following rules
+Configure the Public ACL to 
 
-![image](https://github.com/user-attachments/assets/3f130aab-b2a3-4805-8ecd-c5b15b96d9db)
-
-![image](https://github.com/user-attachments/assets/883f6e4f-c195-48d1-9d88-b9771fca1422)
-
-Configure the Private ACL to the following rules
-
-![image](https://github.com/user-attachments/assets/7c6d5b15-9bbd-464f-a8eb-6882057ef4af)
-
-![image](https://github.com/user-attachments/assets/1c77d5d1-d05a-4133-b8b1-3ac138efa4ac)
 
 
 ## DELIVERABLE 4: SS of Blocked port 8080 to Public Instance Web from your workstation
@@ -100,8 +91,20 @@ Configure the Private ACL to the following rules
 
 ## DELIVERABLE 5: SS of Successful port 8080 curl from Private Instance
 
-
+![image](https://github.com/user-attachments/assets/a5d7565e-6932-4a73-8f79-d6c42ef3b40c)
 
 ## DELIVERABLE 6: SS of Blocked/Timed out nc on port 21 from Private Instance to cosmosweb.champlain.edu
 
+![image](https://github.com/user-attachments/assets/19075a76-83a8-4885-b316-7cf12e7d1c09)
+
+
 ## DELIVERABLE 7 & 8: SS of Public & Private NACL rules
+
+![image](https://github.com/user-attachments/assets/3f130aab-b2a3-4805-8ecd-c5b15b96d9db)
+
+![image](https://github.com/user-attachments/assets/883f6e4f-c195-48d1-9d88-b9771fca1422)
+
+![image](https://github.com/user-attachments/assets/7c6d5b15-9bbd-464f-a8eb-6882057ef4af)
+
+![image](https://github.com/user-attachments/assets/1c77d5d1-d05a-4133-b8b1-3ac138efa4ac)
+
