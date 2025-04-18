@@ -61,13 +61,46 @@ NOTE: for all of the SGs, ensure the VPC is correct
 
 ![image](https://github.com/user-attachments/assets/4e3b7dc6-803e-4a65-a5e4-507c070ff7b7)
 
-
-
 ## DELIVERABLE 3: SS of cosmosweb FTP banner from Private Instance
+
+![image](https://github.com/user-attachments/assets/01aa6c21-4bb0-4e56-9752-1457ae6aa9e7)
+
+NACLs
+
+In VPC, Go Network ACLs > Create Network ACL
+
+![image](https://github.com/user-attachments/assets/2ca2085a-0f32-4d42-96b9-30d37771b60f)
+
+Then create 2 ACLs, one named PublicACL, the other named PrivateACL
+
+For editing ACLs, click the ACL ID
+
+![image](https://github.com/user-attachments/assets/c05d269f-3c27-4146-9f3a-0b304cdd7848)
+
+And associate them with the respective subnets
+
+![image](https://github.com/user-attachments/assets/5cc3bdd5-e6c8-4665-9a55-0ef3acb72cde)
+
+Configure the Public ACL to the following rules
+
+![image](https://github.com/user-attachments/assets/3f130aab-b2a3-4805-8ecd-c5b15b96d9db)
+
+![image](https://github.com/user-attachments/assets/883f6e4f-c195-48d1-9d88-b9771fca1422)
+
+Configure the Private ACL to the following rules
+
+![image](https://github.com/user-attachments/assets/7c6d5b15-9bbd-464f-a8eb-6882057ef4af)
+
+![image](https://github.com/user-attachments/assets/1c77d5d1-d05a-4133-b8b1-3ac138efa4ac)
+
 
 ## DELIVERABLE 4: SS of Blocked port 8080 to Public Instance Web from your workstation
 
+![image](https://github.com/user-attachments/assets/b3363192-8935-45a9-950f-ff86ac841ea3)
+
 ## DELIVERABLE 5: SS of Successful port 8080 curl from Private Instance
+
+
 
 ## DELIVERABLE 6: SS of Blocked/Timed out nc on port 21 from Private Instance to cosmosweb.champlain.edu
 
