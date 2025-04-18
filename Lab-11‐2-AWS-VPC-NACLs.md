@@ -41,6 +41,19 @@ To edit the security groups:
 
 Create the Security Group named "Public-Web" with the following rules, then click Create Security Group
 
+![image](https://github.com/user-attachments/assets/8eb2e065-6f2c-4811-ae27-83ed524dfa8d)
+
+Create the Security Group named "Public-Bastion" with the following rules, then click Create Security Group
+
+![image](https://github.com/user-attachments/assets/c05538cb-ee67-4011-a95e-ad0fd01bdab5)
+
+Create the Security Group named "Private" with the following rules, then click Create Security Group
+
+![image](https://github.com/user-attachments/assets/c05538cb-ee67-4011-a95e-ad0fd01bdab5)
+
+NOTE: for all of the SGs, ensure the VPC is correct
+
+
 
 ## DELIVERABLE 1: SS of successful loading of webpage from port 80 & port 8080
 
