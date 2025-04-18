@@ -1,5 +1,43 @@
-## DELIVERABLE 1: SS of successful loading of webpage from port 80 & port 8080
+# INSTRUCTIONS: 
 
+KEY: 
+
+WEB INSTANCE:
+* Private IP: 10.0.1.85
+* Public IP: 3.210.183.114
+
+JUMP INSTANCE:
+* Private IP: 10.0.1.243
+* Public IP: 44.195.82.75
+
+Private Instance: 
+* IP: 10.0.2.117
+
+There should be two public instances on the public subnet (Auto assigned IPs), one as a web server, and one as a jump box
+
+ON WEB INSTANCE
+
+SSH into server, and install Apache with `yum install httpd`
+
+![image](https://github.com/user-attachments/assets/a5ee632d-1e20-45e9-92ac-bd76cfa680b1)
+
+Configure a web page as shown below in `var/www/html/index.html`
+
+![image](https://github.com/user-attachments/assets/5a1d3ee4-7278-4ebd-aa56-f6efabc71909)
+
+Modify the `/etc/httpd/conf/httpd.conf` file with `Listen 8080` under the default listen port
+
+![image](https://github.com/user-attachments/assets/5a0bd09b-4ded-435c-a3d4-b018bb2e22a0)
+
+ON JUMP INSTANCE
+
+Scp the key pair if not done already, as well as chmod 400 on the .pem file
+
+Then, confirm you can SSH into the WEB instance via it's private IP, as well as SSH into the Private instance.
+
+
+
+## DELIVERABLE 1: SS of successful loading of webpage from port 80 & port 8080
 
 ## DELIVERABLE 2: SS of Curl from Private instance to Public Instance webpage on port 80 and 8080
 
