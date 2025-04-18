@@ -79,3 +79,14 @@ Welcome to the SYS360_TechJournal
 
 * [Lab 10‐1 AWS Virtual Private Cloud](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-10%E2%80%901-AWS-Virtual-Private-Cloud)
 * [Lab 10‐2 VPC From Scratch](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-10%E2%80%902-VPC-From-Scratch)
+
+## Mod 11
+
+### Labs
+
+* [Lab 11‐1 NAT Gateways Instance](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-11%E2%80%901-NAT-Gateways-Instance)
+* [Lab 11‐2 AWS VPC NACLs](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-11%E2%80%902-AWS-VPC-NACLs)
+
+### Assignments
+
+* [Assignment 11‐1 Module 4 and Lab 4.1 from Cloud Security Foundations](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-11%E2%80%901-Module-4-and-Lab-4.1-from-Cloud-Security-Foundations)
