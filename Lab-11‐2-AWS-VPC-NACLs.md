@@ -53,11 +53,15 @@ Create the Security Group named "Private" with the following rules, then click C
 
 NOTE: for all of the SGs, ensure the VPC is correct
 
-
-
 ## DELIVERABLE 1: SS of successful loading of webpage from port 80 & port 8080
 
+![image](https://github.com/user-attachments/assets/2708f97a-86e2-4845-82d6-04d54424f40a)
+
 ## DELIVERABLE 2: SS of Curl from Private instance to Public Instance webpage on port 80 and 8080
+
+![image](https://github.com/user-attachments/assets/4e3b7dc6-803e-4a65-a5e4-507c070ff7b7)
+
+
 
 ## DELIVERABLE 3: SS of cosmosweb FTP banner from Private Instance
 
