@@ -82,6 +82,16 @@ Wait until the CloudTrail sees the new bucket (up to 30min)
 
 Then create a new CloudTrail like before, but with the following configuration
 
+![image](https://github.com/user-attachments/assets/0916cba6-d9a9-4367-92fa-7288d2f8a465)
+
+![image](https://github.com/user-attachments/assets/69bbc6bc-0177-4595-9703-ff9c4240456c)
+
+Click "Next"
+
+![image](https://github.com/user-attachments/assets/0df09aca-3d9a-4544-96ba-a12bd7365bec)
+
+![image](https://github.com/user-attachments/assets/d8137caf-69ed-4935-a864-1187fbf37ebc)
+
 
 
 ## Deliverable 3: Screenshot of Step 5
