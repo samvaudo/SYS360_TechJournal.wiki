@@ -92,6 +92,10 @@ Click "Next"
 
 ![image](https://github.com/user-attachments/assets/d8137caf-69ed-4935-a864-1187fbf37ebc)
 
+Click "Create Trail"
 
+In the s3 bucket that we created (this one is starting with tm7even), upload files, and submit Cloudwatch `PutObject` logs from your Trail
 
-## Deliverable 3: Screenshot of Step 5
+## Deliverable 3: Screenshot of Cloudwatch `PutObject` logs from Trail
+
+![image](https://github.com/user-attachments/assets/9bb12fe9-4289-41bc-b018-f52b96ea789a)
