@@ -91,5 +91,8 @@ Welcome to the SYS360_TechJournal
 
 * [Assignment 11‐1 Module 4 and Lab 4.1 from Cloud Security Foundations](https://github.com/samvaudo/SYS360_TechJournal/wiki/Assignment-11%E2%80%901-Module-4-and-Lab-4.1-from-Cloud-Security-Foundations)
 
-## Mod 12 (FINAL)
+## Mod 12
+* [[Lab 12‐1 CloudTrail](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-12%E2%80%901-CloudTrail)
 
+## Final Week
+* [Lab 14‐1 Remediating an Incident by Using AWS Config and Lambda](https://github.com/samvaudo/SYS360_TechJournal/wiki/Lab-14%E2%80%901-Remediating-an-Incident-by-Using-AWS-Config-and-Lambda)
