@@ -52,8 +52,36 @@ Click on a file shown, and download it. Take a screenshot of the log on your wor
 
 ![image](https://github.com/user-attachments/assets/589d02dd-6e8d-45ce-aa7d-8ed4091172e7)
 
-### Step 4:
+### Step 4: Sending CloudTrail to CloudWatch for viewing in Console
+
+Go back to your trail `Cloudtrail > Trails > YourNameofTrail`
+
+Click the "edit" on the Cloudwatch part of your trail
+
+![image](https://github.com/user-attachments/assets/ff631c87-0f6c-4fa8-bb6b-d821dfe210c7)
+
+Edit the cloudwatch section to the following specifications, then hit "Save Changes"
+
+![image](https://github.com/user-attachments/assets/d2033f96-ac3d-468e-ae8c-7c7a6691071a)
+
+In CloudWatch > Logs > Log Groups, you should see your logs from your trail
 
 ## Deliverable 2: Screenshot of CloudTrail logs in CloudWatch
+
+![image](https://github.com/user-attachments/assets/e0240563-a8f9-4e8a-ab47-cd5d1825b7cb)
+
+### Step 5: Logging Data Events
+
+Create a new S3 bucket with the following configuration
+
+![image](https://github.com/user-attachments/assets/b11b9bec-c293-4740-a60d-a28a3011775e)
+
+Other default options are fine, click "Create Bucket"
+
+Wait until the CloudTrail sees the new bucket (up to 30min)
+
+Then create a new CloudTrail like before, but with the following configuration
+
+
 
 ## Deliverable 3: Screenshot of Step 5
