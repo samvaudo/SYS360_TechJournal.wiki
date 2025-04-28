@@ -1,6 +1,6 @@
 INSTRUCTIONS
 
-
+In the IAM console, choose Roles > AwsConfigLambdaSGRole > Permissions > awsconfig_lambda_ec2_sg_role_policy.
 
 ## Deliverable 1: SS of AWS Config Rule
 
